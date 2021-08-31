@@ -72,9 +72,10 @@ Nos setores de organização também temos facilidades, é possível criar pasta
 
 Depois de conversarmos entre nós, e discutirmos bastante sobre isso, identificamos dois principais riscos no desenvolvimento. O primeiro deles é a complexidade do software, podendo ser muito difícil de produzir e acabar saindo um software bem diferente do que temos em mente. O segundo é o tempo, que, dependendo da data da entrega, podemos ter o mesmo problema citado acima, em que o software sairia diferente do imaginado por nós.
 
-
 ***
 
 ## Canvas
+
+![unknown](https://user-images.githubusercontent.com/56848726/131590426-6b535570-1883-4b74-883a-f5e313f1dab0.png)
 
 
