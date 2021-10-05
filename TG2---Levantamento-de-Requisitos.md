@@ -103,3 +103,16 @@
 
 ![casosdeuso](https://user-images.githubusercontent.com/56848726/135943513-df75d100-8c33-4e2e-b44c-03009af05c31.png)
 
+
+***
+
+## Refinamento inicial da lista de requisitos
+
+### Requisitos Funcionais
+
+* 01 - Todas as modificações são salvas automaticamente em Nuvem.
+* 04 - Uma parte das notas que é protegida por uma senha para guardar outras senhas.
+
+### Requisitos Não Funcionais
+
+* 01 - Todas as modificações na nota (qualquer nova ação: caractere, função, etc.) o servidor atualiza e salva o arquivo. 
