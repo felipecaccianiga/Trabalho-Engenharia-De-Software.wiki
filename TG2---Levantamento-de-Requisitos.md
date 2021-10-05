@@ -101,4 +101,5 @@
 
 ## Diagramas de Caso de Uso
 
+![casosdeuso](https://user-images.githubusercontent.com/56848726/135943513-df75d100-8c33-4e2e-b44c-03009af05c31.png)
 
