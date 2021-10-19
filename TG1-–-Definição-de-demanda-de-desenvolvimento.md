@@ -6,11 +6,17 @@ Uma oportunidade de criar um organizador, não apenas de texto, para que as pess
 
 <br>
 
+***
+
+
 ### A razão ou justificativa para esta demanda
 
 Fazer com que pessoas se organizem melhor em suas vidas, com essa ideia de bloco de notas interativo e multifuncional.
 
 <br>
+
+
+***
 
 ### A descrição sucinta do produto de software que será produzido
 
@@ -18,11 +24,17 @@ Um software pessoal de notas multifuncional, com foco na organização de tarefa
 
 <br>
 
+***
+
+
 ### Identifique os clientes, usuários e demais envolvidos/impactados com o produto
 
 Os usuários serão aqueles que buscam por uma ferramenta de organização pessoal, profissional dentre outras áreas. Serão pessoas que procuram um bloco de notas virtual com muito mais recursos que um simples pedaço de papel pode oferecer.
 
 <br>
+
+***
+
 
 ### Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto
 
@@ -48,11 +60,17 @@ Os usuários serão aqueles que buscam por uma ferramenta de organização pesso
 
 <br>
 
+***
+
+
 ### Descreva quais recursos a equipe dispõe para este desenvolvimento
 
 Nossa equipe dispõe de ambientes de desenvolvimento para várias linguagens (IDLE), desde HTML até C#, possuímos também alguns conhecimentos extracurriculares como GIT, conhecimento do framework SpringBoot, um pouco de MySQL e também em ICoreDraw.
 
 <br>
+
+***
+
 
 ### Identifique os principais critérios de qualidade para o produto
 
@@ -67,6 +85,9 @@ Adicionar recursos (imagens, títulos h1, h2, h3, tabelas) é muito intuitivo e,
 Nos setores de organização também temos facilidades, é possível criar pastas e subpastas com diversos temas (como pessoal, profissional, finanças, ou o que desejar), para que todas as anotações estejam devidamente separadas.
 
 <br>
+
+***
+
 
 ### Avalie os riscos
 
