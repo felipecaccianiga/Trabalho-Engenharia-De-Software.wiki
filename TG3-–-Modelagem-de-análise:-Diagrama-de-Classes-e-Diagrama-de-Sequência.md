@@ -11,3 +11,4 @@
 ***
 
 # Diagrama de sequência de casos de uso
+![diagramasequencia](https://user-images.githubusercontent.com/56848726/137912813-8f23c9ca-3b8d-4232-ad1d-e236831c08e7.png)
